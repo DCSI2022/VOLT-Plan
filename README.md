@@ -4,7 +4,7 @@ Vision–Language Segmentation and Obstacle-Aware Multi-View LiDAR Ray-Tracing P
 
 Zhiye Wang, Chi Chen, Ang Jin, Shaolong Wu, Zhengfei Yan, Yuhang Xu, and Miaozhong Xu
 
-> **Code Release Status:** The manuscript has been accepted in *Remote Sensing* and is currently in the proofing stage. The standalone offline research implementation (training, inference, localization, planning, ablation scripts, and a synthetic smoke test) is undergoing final code commenting and cleanup and is scheduled to be publicly released in this repository on **1 January 2027**.
+> **Code Release Status:** The manuscript has been accepted in *Remote Sensing* and is currently in the proofing stage. The standalone offline research implementation (training, inference, localization, planning, ablation scripts, and a synthetic smoke test) is undergoing final code commenting and cleanup and will be publicly released in this repository shortly upon publication.
 
 ## Overview
 
@@ -12,7 +12,7 @@ Zhiye Wang, Chi Chen, Ang Jin, Shaolong Wu, Zhengfei Yan, Yuhang Xu, and Miaozho
 
 ## Software Environment & Dependencies
 
-The core software stack documented for the VOLT-Plan release environment is listed below. Full installation scripts and dependency manifests (`requirements.txt`) will be included with the public code release on 1 January 2027.
+The core software stack documented for the VOLT-Plan release environment is listed below. Full installation scripts and dependency manifests (`requirements.txt`) will be included with the upcoming public code release.
 
 | Component | Documented Version / Specification |
 | --- | --- |
@@ -41,10 +41,10 @@ git clone https://github.com/THU-MIG/yoloe.git
 
 # Remaining Python dependencies (`requirements.txt`, including numpy<2, scipy, laspy,
 # opencv-python, matplotlib, PyYAML, pillow, timm==0.9.5, tqdm, ftfy, regex)
-# will be uploaded with the code release on 1 January 2027.
+# will be uploaded with the upcoming public code release.
 ```
 
-## Planned Code Release (Scheduled: 1 January 2027)
+## Planned Code Release
 
 The upcoming release will include the implementation and ablation scripts for the three main stages:
 
